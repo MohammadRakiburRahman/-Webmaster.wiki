@@ -112,7 +112,7 @@ Describe at least one client and one service that could use your Web API. You mu
 
 Client: Weather tracker mobile app. Application where user can monitor specific weather conditions of their choosing locations in Finland. Users can add, modify and delete the weather variables shown of these locations they are monitoring. The user can make certain locations their favorite and get notifications when something happens in that locations weather. Users can also modify the list by adding or deleting some of those locations.
 
-
+Service: A service which tracks the temperatures, and other weather variables across various Finnish cities, and for example, calculates the average temperatures across different periods of time.
 
 ## Related work
 <details>
