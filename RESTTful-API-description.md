@@ -60,7 +60,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-a
+This weather web API offers different functionalities for user to track different weather conditions in different towns in current time. Weather condition for a location always has the current temperature for it, but the user can add different things to it for example current wind, humidity etc. If the user didn't get everything he wanted about the weather for a specific location he can modify this later on to track more things. The user can also delete specific tracked location.
 
 ---
 
