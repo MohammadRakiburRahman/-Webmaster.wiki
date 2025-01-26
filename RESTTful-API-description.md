@@ -129,10 +129,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 </details>
 
 ---
-
-
-
-:pencil2: *Write your text here*
+Ilmatieteen laitos API. It's a WFS 2.0 service, which implements WFS Simple Profile. It's a Crud Rest API. It can be used for getting, for example, weather, sea and air quality information. Operations include GetCapabilites, DescribeFeatureType, ListStoredQuaries, DescribeStoredQueries and GetFeature. Ilmatieteenlaitos API is at least used by the ilmatieteenlaitos mobile application.
 
 ---
 
@@ -140,8 +137,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Completing Deliverable 1 + Meeting| Kalle Tapio| 4,5 h| 
+|Completing Deliverable 1 + Meeting| Jussi Saariniemi| 4,5 h|
+|Meeting|Fahim Istiak|~30min| 
+|Meeting|Mohammad Rahman|~30min| 
