@@ -88,8 +88,7 @@ This section is important because it outlines the concepts that you will later i
 </details>
 
 ---
-
-:pencil2: *Write your text here and draw the diagram*
+The API gives user the ability to create a list of current weather of different locations. The list consists of all the locations the users wants to track. Each location has at least the information of the current temperature, but if the users wants to track more things (wind, cloudiness) they can add those to the location object. The user can make some locations of his their favorite.
 
 ---
 
