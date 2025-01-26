@@ -106,7 +106,7 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-:pencil2: *Write your text here*
+Client: Weather tracker mobile app. Application where user can monitor specific weather conditions for their chose locations in Finland. Users can add, modify and delete the weather variables shown of these locations they are monitoring. The user can make certain locations their favorite and get notifications when something happens in that locations weather. 
 
 
 
